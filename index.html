@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMK Nusantara - Sekolah Unggulan Masa Depan</title>
+    <meta name="description" content="SMK Nusantara - Sekolah unggulan dengan akreditasi A, fasilitas modern, dan kurikulum terkini">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="images/logo/favicon.ico">
+    <link rel="shortcut icon" type="image/x-icon" href="images/logo/favicon.ico">
+
+    <!-- ⚡ TAMBAHKAN INI - WAJIB SEBELUM script.js -->
+    <script src="config/konten.js"></script>
+    <script src="config/gambar.js"></script>
+</head>
+<body data-page="beranda">
+
+    <!-- ============================================
+         PAGE LOADING OVERLAY
+         ============================================ -->
+    <div class="page-loader" id="pageLoader">
+        <div class="loader-wrapper">
+            <div class="loader-icon">
+                <i class="fas fa-graduation-cap"></i>
+            </div>
+            <h2 class="loader-title">SMK Nusantara</h2>
+            <div class="loader-spinner">
+                <div class="spinner-ring"></div>
+                <div class="spinner-ring"></div>
+                <div class="spinner-ring"></div>
+            </div>
+            <div class="loader-progress">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+            <p class="loader-text" id="loaderText">Memuat halaman...</p>
+            <span class="loader-percent" id="loaderPercent">0%</span>
+        </div>
+        <div class="loader-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+    </div>
+
+    <!-- Top Progress Bar -->
+    <div class="top-progress" id="topProgress">
+        <div class="top-progress-bar"></div>
+    </div>
+
+    <!-- ============================================
+         NAVBAR (SAMA DI SEMUA HALAMAN)
+         ============================================ -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-graduation-cap"></i>
+                <span>SMK <span class="highlight">Nusantara</span></span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link active" data-page="beranda">Beranda</a></li>
+                <li><a href="tentang.html" class="nav-link" data-page="tentang">Tentang</a></li>
+                <li><a href="program.html" class="nav-link" data-page="program">Program</a></li>
+                <li><a href="guru.html" class="nav-link" data-page="guru">Guru</a></li>
+                <li><a href="galeri.html" class="nav-link" data-page="galeri">Galeri</a></li>
+                <li><a href="kontak.html" class="nav-link" data-page="kontak">Kontak</a></li>
+                <li>
+                    <a href="https://spmb.samarindakota.go.id/" 
+                    class="nav-link" 
+                    target="_blank" 
+                    rel="noopener noreferrer">
+                        SPMB
+                    </a>
+                </li>
+
+            </ul>
+            <div class="nav-actions">
+                <a href="kontak.html" class="btn btn-primary btn-sm">
+                    <i class="fas fa-user-plus"></i> Daftar
+                </a>
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ============================================
+         KONTEN HALAMAN BERANDA
+         ============================================ -->
+
+    <!-- ✅ HERO SECTION - Terkoneksi ke config.js -->
+<section class="hero">
+    <div class="hero-bg-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+    </div>
+    <div class="container hero-container">
+        <!-- ⚡ ID heroContent WAJIB ADA - untuk render dari JS -->
+        <div class="hero-content" id="heroContent"></div>
+        <!-- ⚡ ID heroImage WAJIB ADA - untuk render dari JS -->
+        <div class="hero-image animate-item" id="heroImage"></div>
+    </div>
+</section>
+
+    <!-- Features Strip -->
+    <section class="features-strip">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fas fa-laptop-code"></i></div>
+                    <div class="feature-text">
+                        <h4>Lab Modern</h4>
+                        <p>Fasilitas teknologi terkini</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fas fa-book-open"></i></div>
+                    <div class="feature-text">
+                        <h4>Kurikulum Merdeka</h4>
+                        <p>Pembelajaran berbasis proyek</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fas fa-handshake"></i></div>
+                    <div class="feature-text">
+                        <h4>Kerjasama Industri</h4>
+                        <p>Magang & penempatan kerja</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fas fa-globe-americas"></i></div>
+                    <div class="feature-text">
+                        <h4>Berbasis Internasional</h4>
+                        <p>Standar pendidikan global</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+     <!-- ✅ NEWS SECTION - Terkoneksi ke config.js -->
+        <section class="news" id="berita">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-tag center">
+                        <i class="fas fa-newspaper"></i>
+                        <span>Berita & Informasi</span>
+                    </div>
+                    <h2 class="section-title center">
+                        Berita <span class="gradient-text">Terbaru</span>
+                    </h2>
+                    <p class="section-subtitle">
+                        Informasi terkini seputar kegiatan dan prestasi sekolah
+                    </p>
+                </div>
+                <!-- ⚡ ID beritaGrid WAJIB ADA - untuk render dari JS -->
+                <div class="news-grid" id="beritaGrid"></div>
+            </div>
+        </section>
+
+    <!-- Quick Links Section -->
+    <section class="quick-links">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-tag center">
+                    <i class="fas fa-compass"></i>
+                    <span>Jelajahi</span>
+                </div>
+                <h2 class="section-title center">
+                    Apa yang Ingin Kamu
+                    <span class="gradient-text">Ketahui?</span>
+                </h2>
+            </div>
+            <div class="quick-links-grid">
+                <a href="tentang.html" class="quick-link-card page-link">
+                    <div class="quick-link-icon" style="background: linear-gradient(135deg, #667eea, #764ba2);">
+                        <i class="fas fa-school"></i>
+                    </div>
+                    <h3>Tentang Kami</h3>
+                    <p>Visi, misi, dan sejarah sekolah</p>
+                    <span class="quick-link-arrow"><i class="fas fa-arrow-right"></i></span>
+                </a>
+                <a href="program.html" class="quick-link-card page-link">
+                    <div class="quick-link-icon" style="background: linear-gradient(135deg, #f093fb, #f5576c);">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Program Keahlian</h3>
+                    <p>6 program keahlian unggulan</p>
+                    <span class="quick-link-arrow"><i class="fas fa-arrow-right"></i></span>
+                </a>
+                <a href="guru.html" class="quick-link-card page-link">
+                    <div class="quick-link-icon" style="background: linear-gradient(135deg, #4facfe, #00f2fe);">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                    </div>
+                    <h3>Tenaga Pengajar</h3>
+                    <p>Guru profesional & bersertifikasi</p>
+                    <span class="quick-link-arrow"><i class="fas fa-arrow-right"></i></span>
+                </a>
+                <a href="kontak.html" class="quick-link-card page-link">
+                    <div class="quick-link-icon" style="background: linear-gradient(135deg, #43e97b, #38f9d7);">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3>Hubungi Kami</h3>
+                    <p>Info pendaftaran & kontak</p>
+                    <span class="quick-link-arrow"><i class="fas fa-arrow-right"></i></span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Siap Bergabung dengan SMK Nusantara?</h2>
+                <p>Daftarkan diri Anda sekarang dan raih masa depan gemilang bersama kami!</p>
+                <div class="cta-buttons">
+                    <a href="kontak.html" class="btn btn-white btn-lg page-link">
+                        <i class="fas fa-user-plus"></i> Daftar Sekarang
+                    </a>
+                    <a href="program.html" class="btn btn-outline-white btn-lg page-link">
+                        <i class="fas fa-book"></i> Lihat Program
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         FOOTER (SAMA DI SEMUA HALAMAN)
+         ============================================ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="footer-logo">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span>SMK <span class="highlight">Nusantara</span></span>
+                    </a>
+                    <p>Membangun generasi unggul dan berkarakter untuk masa depan Indonesia.</p>
+                    <div class="footer-socials">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Menu</h4>
+                    <ul>
+                        <li><a href="index.html">Beranda</a></li>
+                        <li><a href="tentang.html">Tentang Kami</a></li>
+                        <li><a href="program.html">Program</a></li>
+                        <li><a href="guru.html">Guru</a></li>
+                        <li><a href="kontak.html">Kontak</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Program Keahlian</h4>
+                    <ul>
+                        <li><a href="program.html">Rekayasa Perangkat Lunak</a></li>
+                        <li><a href="program.html">Desain Komunikasi Visual</a></li>
+                        <li><a href="program.html">Teknik Komputer & Jaringan</a></li>
+                        <li><a href="program.html">Akuntansi & Keuangan</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Kontak</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-map-marker-alt"></i> Jl. Pendidikan No. 123</li>
+                        <li><i class="fas fa-phone"></i> (021) 1234-5678</li>
+                        <li><i class="fas fa-envelope"></i> info@smknusantara.sch.id</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 SMK Nusantara. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Kebijakan Privasi</a>
+                    <a href="#">Syarat & Ketentuan</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>

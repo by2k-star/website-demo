@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guru Guru - SMK Nusantara</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="images/logo/favicon.ico">
+    <link rel="shortcut icon" type="image/x-icon" href="images/logo/favicon.ico">
+    
+    <!-- ⚡ TAMBAHKAN INI - WAJIB SEBELUM script.js -->
+    <script src="config/konten.js"></script>
+    <script src="config/gambar.js"></script>
+</head>
+<body data-page="guru">
+
+    <!-- Page Loader (SAMA di semua halaman) -->
+    <div class="page-loader" id="pageLoader">
+        <div class="loader-wrapper">
+            <div class="loader-icon"><i class="fas fa-graduation-cap"></i></div>
+            <h2 class="loader-title">SMK Nusantara</h2>
+            <div class="loader-spinner">
+                <div class="spinner-ring"></div>
+                <div class="spinner-ring"></div>
+                <div class="spinner-ring"></div>
+            </div>
+            <div class="loader-progress">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+            <p class="loader-text" id="loaderText">Memuat halaman...</p>
+            <span class="loader-percent" id="loaderPercent">0%</span>
+        </div>
+        <div class="loader-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+    </div>
+
+    <div class="top-progress" id="topProgress">
+        <div class="top-progress-bar"></div>
+    </div>
+
+    <!-- Navbar (SAMA - hanya ubah class active) -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-graduation-cap"></i>
+                <span>SMK <span class="highlight">Nusantara</span></span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link" data-page="beranda">Beranda</a></li>
+                <li><a href="tentang.html" class="nav-link" data-page="tentang">Tentang</a></li>
+                <li><a href="program.html" class="nav-link" data-page="program">Program</a></li>
+                <li><a href="guru.html" class="nav-link active" data-page="guru">Guru</a></li>
+                <li><a href="galeri.html" class="nav-link" data-page="galeri">Galeri</a></li>
+                <li><a href="kontak.html" class="nav-link" data-page="kontak">Kontak</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="kontak.html" class="btn btn-primary btn-sm">
+                    <i class="fas fa-user-plus"></i> Daftar
+                </a>
+                <button class="hamburger" id="hamburger">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Teachers Section -->
+    <!-- ✅ SECTION GURU - Terkoneksi ke config.js -->
+    <section class="teachers">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-tag center">
+                    <i class="fas fa-chalkboard-teacher"></i>
+                    <span>Tenaga Pengajar</span>
+                </div>
+                <h2 class="section-title center">
+                    Guru <span class="gradient-text">Profesional</span> Kami
+                </h2>
+                <p class="section-subtitle">
+                    Didukung oleh tenaga pengajar berpengalaman dan bersertifikasi
+                </p>
+            </div>
+            <!-- ⚡ ID guruGrid WAJIB ADA - untuk render dari JS -->
+            <div class="teachers-grid" id="guruGrid"></div>
+        </div>
+    </section>
+
+    <!-- Footer (SAMA) -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="footer-logo">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span>SMK <span class="highlight">Nusantara</span></span>
+                    </a>
+                    <p>Membangun generasi unggul dan berkarakter.</p>
+                    <div class="footer-socials">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Menu</h4>
+                    <ul>
+                        <li><a href="index.html">Beranda</a></li>
+                        <li><a href="tentang.html">Tentang Kami</a></li>
+                        <li><a href="program.html">Program</a></li>
+                        <li><a href="kontak.html">Kontak</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Program Keahlian</h4>
+                    <ul>
+                        <li><a href="program.html">Rekayasa Perangkat Lunak</a></li>
+                        <li><a href="program.html">Desain Komunikasi Visual</a></li>
+                        <li><a href="program.html">Teknik Komputer & Jaringan</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Kontak</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-map-marker-alt"></i> Jl. Pendidikan No. 123</li>
+                        <li><i class="fas fa-phone"></i> (021) 1234-5678</li>
+                        <li><i class="fas fa-envelope"></i> info@smknusantara.sch.id</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 SMK Nusantara. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
